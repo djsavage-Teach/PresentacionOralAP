@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller de Preparación AP Spanish</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .correct { background-color: #d1fae5; border-color: #10b981; }
+        .incorrect { background-color: #fee2e2; border-color: #ef4444; }
+        .match-card { cursor: grab; transition: all 0.2s; }
+        .match-card:active { cursor: grabbing; }
+        .drop-zone { min-height: 50px; transition: background 0.3s; }
+        .drop-active { background-color: #f0f9ff; border-color: #3b82f6; }
+    </style>
+</head>
+<body class="bg-slate-50 min-h-screen p-4 md:p-8 font-sans text-slate-800">
+
+    <div class="max-w-4xl mx-auto bg-white shadow-xl rounded-2xl overflow-hidden mb-10">
+        <!-- Header -->
+        <div class="bg-blue-600 p-6 text-white text-center">
+            <h1 class="text-3xl font-bold">🎯 Taller de HIVE: Comparación Cultural</h1>
+            <p class="mt-2 opacity-90 text-lg italic">Nivel Pro: De los "Hechos" al "Análisis"</p>
+        </div>
+
+        <div class="p-6 space-y-12">
+            
+            <!-- Parte 1: El Laboratorio de Análisis (Expanded) -->
+            <section class="border-l-4 border-blue-500 pl-4">
+                <h2 class="text-2xl font-bold text-blue-700 mb-4 flex items-center">
+                    <span class="mr-2">📋</span> Parte 1: El Camino al 5
+                </h2>
+                <p class="mb-6 text-slate-600">No digas solo <strong>lo que pasa</strong>. Explica <strong>por qué</strong> pasa y qué <strong>siente</strong> la gente.</p>
+                
+                <div class="space-y-6">
+                    <!-- Scenario 1: Redes Sociales -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 shadow-sm">
+                        <h4 class="font-bold text-blue-800 mb-2">Escenario A: Redes Sociales</h4>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="bg-red-50 p-3 rounded border border-red-100 text-sm italic">
+                                <span class="text-red-700 font-bold">Score 2/3 (Hecho):</span> "En mi comunidad usan TikTok y en México usan WhatsApp para ver noticias."
+                            </div>
+                            <div class="bg-green-50 p-3 rounded border border-green-100 text-sm italic">
+                                <span class="text-green-700 font-bold">Score 5 (Análisis):</span> "A diferencia de Utah, donde las redes se usan para el entretenimiento, en México el uso de WhatsApp refleja una <strong>desconfianza</strong> hacia los medios oficiales, creando un sentido de <strong>solidaridad comunitaria</strong>."
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scenario 2: La Familia -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 shadow-sm">
+                        <h4 class="font-bold text-blue-800 mb-2">Escenario B: Influencia de la Familia</h4>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="bg-red-50 p-3 rounded border border-red-100 text-sm italic">
+                                <span class="text-red-700 font-bold">Score 2/3 (Hecho):</span> "Mis padres me dicen por quién votar y en Chile también escuchan a sus padres."
+                            </div>
+                            <div class="bg-green-50 p-3 rounded border border-green-100 text-sm italic">
+                                <span class="text-green-700 font-bold">Score 5 (Análisis):</span> "Mientras que en mi comunidad la familia es la fuente principal de valores, en Chile los jóvenes enfrentan una <strong>brecha generacional</strong>, cuestionando las lealtades políticas de sus padres debido al <strong>desencanto</strong> con el pasado."
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scenario 3: El Voto -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 shadow-sm">
+                        <h4 class="font-bold text-blue-800 mb-2">Escenario C: El Voto Joven</h4>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="bg-red-50 p-3 rounded border border-red-100 text-sm italic">
+                                <span class="text-red-700 font-bold">Score 2/3 (Hecho):</span> "En Argentina votan a los 16. En Utah a los 18. Es una diferencia de edad."
+                            </div>
+                            <div class="bg-green-50 p-3 rounded border border-green-100 text-sm italic">
+                                <span class="text-green-700 font-bold">Score 5 (Análisis):</span> "Este cambio de edad en Argentina fomenta un <strong>sentido de empoderamiento</strong> temprano, contrastando con la <strong>apatía</strong> relativa en mi comunidad, donde el voto se percibe como un trámite y no como un motor de cambio social."
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scenario 4: Desafíos -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 shadow-sm">
+                        <h4 class="font-bold text-blue-800 mb-2">Escenario D: Desafíos Políticos</h4>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="bg-red-50 p-3 rounded border border-red-100 text-sm italic">
+                                <span class="text-red-700 font-bold">Score 2/3 (Hecho):</span> "En Colombia hay problemas de guerra y en Utah hay problemas de educación."
+                            </div>
+                            <div class="bg-green-50 p-3 rounded border border-green-100 text-sm italic">
+                                <span class="text-green-700 font-bold">Score 5 (Análisis):</span> "La inestabilidad en Colombia genera un <strong>escepticismo</strong> profundo hacia las instituciones, obligando a los jóvenes a un <strong>activismo</strong> más directo, a diferencia de la participación pasiva que observo en mi propia comunidad."
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Parte 2: El Juego de Vocabulario (Matching) -->
+            <section class="bg-blue-900 text-white p-6 rounded-2xl shadow-inner">
+                <h2 class="text-xl font-bold text-yellow-400 mb-2 flex items-center">
+                    <span class="mr-2">🎮</span> Vocabulario de Análisis: Matching Game
+                </h2>
+                <p class="text-blue-200 text-sm mb-6">Arrastra la palabra en español a su significado correcto en inglés.</p>
+                
+                <div class="flex flex-col md:flex-row gap-6">
+                    <!-- Words -->
+                    <div class="flex-1 space-y-2">
+                        <div draggable="true" ondragstart="drag(event)" id="w1" class="match-card bg-blue-800 p-2 rounded border border-blue-600 text-center text-sm">La Apatía</div>
+                        <div draggable="true" ondragstart="drag(event)" id="w2" class="match-card bg-blue-800 p-2 rounded border border-blue-600 text-center text-sm">El Desencanto</div>
+                        <div draggable="true" ondragstart="drag(event)" id="w3" class="match-card bg-blue-800 p-2 rounded border border-blue-600 text-center text-sm">El Empoderamiento</div>
+                        <div draggable="true" ondragstart="drag(event)" id="w4" class="match-card bg-blue-800 p-2 rounded border border-blue-600 text-center text-sm">El Escepticismo</div>
+                        <div draggable="true" ondragstart="drag(event)" id="w5" class="match-card bg-blue-800 p-2 rounded border border-blue-600 text-center text-sm">El Involucramiento</div>
+                    </div>
+                    
+                    <!-- Definitions -->
+                    <div class="flex-1 space-y-2">
+                        <div ondrop="drop(event, 'w5')" ondragover="allowDrop(event)" class="drop-zone border-2 border-dashed border-blue-700 rounded p-2 text-center text-xs flex items-center justify-center">Active Participation / Involvement</div>
+                        <div ondrop="drop(event, 'w1')" ondragover="allowDrop(event)" class="drop-zone border-2 border-dashed border-blue-700 rounded p-2 text-center text-xs flex items-center justify-center">Lack of interest (Boredom with politics)</div>
+                        <div ondrop="drop(event, 'w4')" ondragover="allowDrop(event)" class="drop-zone border-2 border-dashed border-blue-700 rounded p-2 text-center text-xs flex items-center justify-center">Skepticism / Doubt</div>
+                        <div ondrop="drop(event, 'w2')" ondragover="allowDrop(event)" class="drop-zone border-2 border-dashed border-blue-700 rounded p-2 text-center text-xs flex items-center justify-center">Disillusionment / Disenchantment</div>
+                        <div ondrop="drop(event, 'w3')" ondragover="allowDrop(event)" class="drop-zone border-2 border-dashed border-blue-700 rounded p-2 text-center text-xs flex items-center justify-center">Empowerment / Taking control</div>
+                    </div>
+                </div>
+                <div id="game-feedback" class="mt-4 text-center font-bold text-yellow-400 h-6"></div>
+            </section>
+
+            <!-- Parte 3: Desafío de Escritura (The "Final Boss") -->
+            <section class="bg-orange-50 p-6 rounded-2xl border-2 border-orange-200">
+                <h2 class="text-xl font-bold text-orange-800 mb-4">✍️ El Desafío Final: Sé el Examinador</h2>
+                <p class="text-sm text-orange-700 mb-4">Aquí tienes una respuesta nivel 2. <strong>Riescríbela</strong> para que sea nivel 5 usando el vocabulario de arriba.</p>
+                
+                <div class="bg-white p-4 rounded-lg border border-orange-200 mb-4">
+                    <p class="text-xs font-bold text-slate-400 mb-1 tracking-widest">PROMPT DE NIVEL 2:</p>
+                    <p class="italic text-slate-700">"En mi comunidad los jóvenes no hablan de política porque es aburrida. En Chile, los jóvenes protestan en las calles porque no les gustan las leyes."</p>
+                </div>
+
+                <textarea id="student-rewrite" placeholder="Escribe tu versión nivel 5 aquí..." class="w-full h-32 p-4 rounded-lg border-2 border-orange-200 focus:border-orange-500 outline-none text-sm shadow-inner mb-4"></textarea>
+                
+                <div class="flex gap-2">
+                    <button onclick="toggleModel()" class="bg-orange-600 text-white px-4 py-2 rounded-lg text-sm font-bold hover:bg-orange-700 transition">Ver Ejemplo de Nivel 5</button>
+                </div>
+                
+                <div id="model-answer" class="hidden-content mt-4 p-4 bg-green-100 rounded border border-green-200 text-sm text-green-900 animate-pulse">
+                    <strong>Sugerencia Nivel 5:</strong> "Mientras que en mi comunidad predomina una <strong>apatía</strong> generalizada debido a que la política se percibe como algo ajeno, en Chile se observa un <strong>involucramiento</strong> apasionado impulsado por el <strong>desencanto</strong> social, transformando la protesta en una forma de expresión política necesaria."
+                </div>
+            </section>
+
+            <!-- Parte 4: Reto Oral Final (Expanded with instructions) -->
+            <section class="bg-slate-900 text-white p-6 rounded-xl">
+                <h2 class="text-2xl font-bold text-yellow-400 flex items-center">
+                    <span class="mr-2">🎙️</span> Reto Oral Final: 2 Minutos Sin Parar
+                </h2>
+                <p class="mt-2 text-slate-300 italic mb-6">"¿Cómo influyen las redes sociales en el activismo de tu comunidad vs. un país hispano?"</p>
+                
+                <div class="flex flex-col items-center justify-center space-y-4 mb-8">
+                    <div id="timer" class="text-6xl font-mono">02:00</div>
+                    <div class="flex gap-4">
+                        <button id="start-btn" onclick="startTimer()" class="bg-green-500 hover:bg-green-600 px-6 py-2 rounded-full font-bold transition">Empezar</button>
+                        <button id="reset-btn" onclick="resetTimer()" class="bg-slate-700 hover:bg-slate-600 px-6 py-2 rounded-full font-bold transition">Reiniciar</button>
+                    </div>
+                </div>
+
+                <div id="scaffold-prompts" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-slate-800 p-4 rounded-lg border border-slate-700">
+                        <p class="text-yellow-400 font-bold mb-2 underline decoration-yellow-600">Minuto 1: Los Hechos (The "What")</p>
+                        <ul class="text-xs space-y-2 text-slate-300">
+                            <li>• Identifica claramente tu comunidad (Brigham City/Utah) y el país hispano.</li>
+                            <li>• Describe las similitudes básicas (ej. edad para votar, uso de apps).</li>
+                            <li>• Menciona las plataformas específicas que utilizan (WhatsApp vs. Snapchat).</li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-800 p-4 rounded-lg border border-slate-700">
+                        <p class="text-yellow-400 font-bold mb-2 underline decoration-yellow-600">Minuto 2: El Análisis (The "Why")</p>
+                        <ul class="text-xs space-y-2 text-slate-300">
+                            <li>• Usa los conectores de comparación (A diferencia de..., Por otro lado...).</li>
+                            <li>• **CLAVE:** Usa el vocabulario de **Actitudes** (Apatía, Desencanto, Empoderamiento).</li>
+                            <li>• Explica por qué existe esa actitud (ej. desconfianza en el gobierno, historia de crisis).</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <script>
+        // Matching Game Logic
+        function allowDrop(ev) { ev.preventDefault(); }
+        function drag(ev) { ev.dataTransfer.setData("text", ev.target.id); }
+        function drop(ev, correctId) {
+            ev.preventDefault();
+            const data = ev.dataTransfer.getData("text");
+            const feedback = document.getElementById('game-feedback');
+            
+            if (data === correctId) {
+                ev.target.appendChild(document.getElementById(data));
+                ev.target.classList.add('bg-green-800');
+                feedback.innerText = "¡Correcto!";
+                setTimeout(() => feedback.innerText = "", 2000);
+            } else {
+                feedback.innerText = "❌ Intenta de nuevo";
+                setTimeout(() => feedback.innerText = "", 2000);
+            }
+        }
+
+        // Writing Challenge Toggle
+        function toggleModel() {
+            const el = document.getElementById('model-answer');
+            el.classList.toggle('hidden-content');
+        }
+
+        // Timer Logic
+        let timeLeft = 120;
+        let timerId = null;
+        function startTimer() {
+            if (timerId) return;
+            document.getElementById('start-btn').disabled = true;
+            timerId = setInterval(() => {
+                timeLeft--; updateTimerDisplay();
+                if (timeLeft <= 0) { clearInterval(timerId); timerId = null; alert("¡Práctica terminada!"); }
+            }, 1000);
+        }
+        function resetTimer() {
+            clearInterval(timerId); timerId = null; timeLeft = 120; updateTimerDisplay();
+            document.getElementById('start-btn').disabled = false;
+        }
+        function updateTimerDisplay() {
+            const mins = Math.floor(timeLeft / 60); const secs = timeLeft % 60;
+            document.getElementById('timer').innerText = `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+        }
+    </script>
+</body>
+</html>
